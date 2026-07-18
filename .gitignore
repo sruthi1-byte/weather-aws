@@ -1,0 +1,19 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend / AWS SAM
+backend/.aws-sam/
+backend/__pycache__/
+backend/*.pyc
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
